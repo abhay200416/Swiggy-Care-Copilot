@@ -85,6 +85,10 @@ class AskRequest(BaseModel):
         if not value.strip():
             raise ValueError("Field must not be blank.")
         return value
+        
+@app.get("/")
+def root() -> str:
+    return "Swiggy Care Copilot API"
 
 
 @app.get("/health")
